@@ -35,7 +35,7 @@
 ## 🛠️ Технологический стек
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css,react,nodejs,git,github,vscode,linux,bash&perline=7" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css,nodejs,git,github,vscode,linux,bash&perline=7" alt="skills" />
 </p>
 
 ---
