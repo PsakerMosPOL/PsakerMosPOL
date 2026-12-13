@@ -3,12 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f3b73,100:6e9bf0&height=220&section=header&animation=fadeIn" width="100%" alt="header" />
 </p>
 
-<!-- ═══════════ TYPING ANIMATION ═══════════ -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=6E9BF0&center=true&vCenter=true&width=640&lines=Разработчик+%F0%9F%92%BB;JavaScript+%7C+TypeScript+%7C+Python+%7C+C%2B%2B;Веб-разработка+%F0%9F%8C%90;Постоянно+учусь+новому+%F0%9F%8C%B1" alt="Typing SVG" />
-  </a>
-</p>
+
 
 
 
