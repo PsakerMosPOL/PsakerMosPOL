@@ -10,12 +10,7 @@
   </a>
 </p>
 
-<!-- ═══════════ BADGES ═══════════ -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=PsakerMosPOL&label=Просмотры%20профиля&color=6e9bf0&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/PsakerMosPOL?label=Подписчики&style=for-the-badge&color=1f3b73" alt="followers" />
-  <img src="https://img.shields.io/github/stars/PsakerMosPOL?label=Звёзды&style=for-the-badge&color=0d1117" alt="stars" />
-</p>
+
 
 ---
 
